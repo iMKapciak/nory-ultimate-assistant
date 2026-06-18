@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "granola": {
+      "type": "sse",
+      "url": "https://mcp.granola.ai/mcp"
+    },
+    "gmail": {
+      "type": "sse",
+      "url": "https://gmailmcp.googleapis.com/mcp/v1"
+    },
+    "google-calendar": {
+      "type": "sse",
+      "url": "https://calendarmcp.googleapis.com/mcp/v1"
+    },
+    "slack": {
+      "type": "sse",
+      "url": "https://mcp.slack.com/mcp"
+    },
+    "hubspot": {
+      "type": "sse",
+      "url": "https://mcp.hubspot.com/anthropic"
+    },
+    "notion": {
+      "type": "sse",
+      "url": "https://mcp.notion.com/mcp"
+    },
+    "linear": {
+      "type": "sse",
+      "url": "https://mcp.linear.app/mcp"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "nory-ultimate-assistant",
+  "version": "1.0.0",
+  "description": "Nory SC automation — EOD planning, demo playbook updates, performance review tracking, HubSpot attribution, and Linear ticketing.",
+  "author": {
+    "name": "Mateusz Kapciak",
+    "email": "mat@nory.ai"
+  },
+  "repository": "https://github.com/iMKapciak/nory-ultimate-assistant",
+  "keywords": ["nory", "sc", "eod", "planner", "hubspot", "notion", "linear", "granola"]
+}

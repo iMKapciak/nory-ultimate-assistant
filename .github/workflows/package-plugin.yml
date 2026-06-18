@@ -1,0 +1,37 @@
+name: Package Plugin
+
+on:
+  push:
+    branches:
+      - main
+  release:
+    types: [created]
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Package .plugin file
+        run: |
+          cd $GITHUB_WORKSPACE
+          zip -r /tmp/nory-ultimate-assistant.plugin . \
+            -x "*.DS_Store" \
+            -x ".git/*" \
+            -x ".github/*"
+
+      - name: Upload plugin as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: nory-ultimate-assistant
+          path: /tmp/nory-ultimate-assistant.plugin
+          retention-days: 30
+
+      - name: Attach plugin to release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: /tmp/nory-ultimate-assistant.plugin
